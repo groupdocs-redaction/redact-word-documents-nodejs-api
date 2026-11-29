@@ -1,0 +1,13 @@
+{
+  "name": "redact-documents-in-nodejs-api-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Topic: Redact sensitive text and metadata in Word documents with GroupDocs.Redaction for Node.js via Java.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@groupdocs/groupdocs.redaction": "26.11.0"
+  }
+}
